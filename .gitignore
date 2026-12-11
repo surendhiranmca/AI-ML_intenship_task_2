@@ -4,6 +4,9 @@ __pycache__/
 *$py.class
 *.so
 .Python
+env/
+venv/
+ENV/
 build/
 develop-eggs/
 dist/
@@ -22,16 +25,8 @@ wheels/
 
 # Jupyter Notebook
 .ipynb_checkpoints
-*.ipynb_checkpoints
 
-# Virtual Environment
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-
-# IDE
+# IDEs
 .vscode/
 .idea/
 *.swp
@@ -41,10 +36,3 @@ venv.bak/
 # OS
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Data (optional - uncomment if you don't want to track large datasets)
-# *.csv
-
-# Logs
-*.log
